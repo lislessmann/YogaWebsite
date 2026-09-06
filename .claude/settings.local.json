@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /private/tmp/claude-502 -iname \"*.jpg\" -o -iname \"*.jpeg\" -o -iname \"*.png\" 2>/dev/null | head -50)",
+      "Bash(pkill -f \"http.server 8743\")",
+      "Bash(python3)"
+    ]
+  }
+}
