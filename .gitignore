@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Claude Code settings (local only)
+.claude/
+
+# IONOS/Apache settings, not used by GitHub Pages
+.htaccess
